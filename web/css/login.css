@@ -1,0 +1,115 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : 05-Jan-2026, 9:46:43 pm
+    Author     : navin
+*/
+
+
+*{
+	margin:0;
+	padding:0;
+	box-sizing:border-box;
+	font-family:sans-serif;
+}
+
+body{
+	width:100vw;
+	height:100vh;
+	
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	background-image:url('img/heo-image.jpg');
+	background-repeat:no-repeat;
+	background-size:cover;
+	background-position:center;
+}
+
+#contaner{
+	width:500px;
+	height:500px;
+	
+	background-color:green;
+	
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	background-image:url('img/logbar.jpg');
+	background-repeat:no-repeat;
+	background-size:cover;
+	background-position:center;
+	border-radius:20px;
+	box-shadow:10px 10px 5px rgba(0, 0, 0, 0.5);
+}
+h1{
+	color:white;
+	text-transform:uppercase;
+	padding:20px;
+	font-family:italic ,serif;
+	Color:red;
+	
+}
+
+.spann{
+	color:white;
+}
+
+.in{
+	width:100%;
+	height:30px;
+	border-radius:16px;
+	border:none;
+}
+
+#sign{
+	width:100%;
+	height:30px;
+	border:none;
+	border-radius:16px;
+	background-color:yellow;
+}
+
+
+
+.pp{
+	font-family:Georgia ,serif;
+	color:white;
+}
+
+.p{
+	font-family:Georgia ,serif;
+	color:white;
+	width:300px;
+}
+
+.p1{
+	font-family:Georgia ,serif;
+	color:white;
+	width:400px;
+}
+
+.pgender{
+    font-family:Georgia ,serif;
+	color:black;
+}
+
+.textarea{
+    row:"50";
+    height: 550px;
+    width:200px;
+}
+
+
+
+
+
+
+	
+
+
+
+
+

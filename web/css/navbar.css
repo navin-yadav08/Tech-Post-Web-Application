@@ -1,0 +1,37 @@
+/*navbar*/
+
+ #navbar {
+     background-color:#2196f3;
+     width: 100%;
+     height: 40px;
+     border: 0.2px solid black;
+     display: inline-block;
+     display: flex;
+     align-items: center;
+
+ }
+
+ #icon {
+     width: 50px;
+     height: 30px;
+     padding: 4px;
+ }
+
+ #ul{
+    justify-content: space-evenly;
+    margin:310px;
+   
+    
+ }
+
+ .li{
+    justify-content: space-evenly;
+    margin-top:0px;
+    margin-right:20px;
+    color:white;
+ }
+ #option ul li {
+     display: flex;
+     flex-direction: row;
+     display: inline-block;
+ }
